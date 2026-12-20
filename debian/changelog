@@ -1,3 +1,10 @@
+gxde-desktop-schemas (4.0.9) UNRELEASED; urgency=medium
+
+  [ shenmo ]
+  * 将 gxde-movie 加入全屏防息屏应用白名单（fullscreen-workaround-app-list）
+
+ -- shenmo <shenmo@spark-app.store>  Sun, 20 Dec 2026 14:29:29 +0800
+
 gxde-desktop-schemas (4.0.8) UNRELEASED; urgency=medium
 
   [ shenmo ]
