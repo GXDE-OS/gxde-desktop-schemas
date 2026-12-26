@@ -1,3 +1,11 @@
+gxde-desktop-schemas (4.0.10) UNRELEASED; urgency=medium
+
+  [ shenmo ]
+  * 电源 schema 新增 line-power-lock-delay / battery-lock-delay，用于独立设置
+    空闲锁屏时间（默认 0，表示不单独触发锁屏）
+
+ -- shenmo <shenmo@spark-app.store>  Sat, 26 Dec 2026 17:42:00 +0800
+
 gxde-desktop-schemas (4.0.9) UNRELEASED; urgency=medium
 
   [ shenmo ]
