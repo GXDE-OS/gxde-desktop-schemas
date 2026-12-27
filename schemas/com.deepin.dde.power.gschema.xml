@@ -20,7 +20,7 @@
 			<description></description>
 		</key>
 		<key type="i" name="battery-lock-delay">
-			<default>0</default>
+			<default>300</default>
 			<range min="0"/>
 			<summary/>
 			<description></description>
@@ -38,7 +38,7 @@
 			<description></description>
 		</key>
 		<key type="i" name="line-power-lock-delay">
-			<default>0</default>
+			<default>900</default>
 			<range min="0"/>
 			<summary/>
 			<description></description>
@@ -86,13 +86,13 @@
 		</key>
 		<key type="b" name="fullscreen-workaround-enabled">
 			<default>true</default>
-			<summary>for debug purposes</summary>
-			<description>for debug purposes, set this key to false to disable fullscreen-workaround.</description>
+			<summary>Inhibit idle while a fullscreen window is active</summary>
+			<description>When enabled, any activated fullscreen window postpones automatic screen blanking, locking and suspend.</description>
 		</key>
 		<key type="as" name="fullscreen-workaround-app-list">
 			<default>['libflash','chrome','firefox','mplayer','operaplugin','soffice','wpp','evince','vlc','totem','gxde-movie']</default>
-			<summary>fullscreen workground app list</summary>
-			<description>app in list fullscreen inhbit screensaver</description>
+			<summary>Deprecated; ignored</summary>
+			<description>Former app whitelist. Any activated fullscreen window now inhibits idle; this key is kept only for compatibility.</description>
 		</key>
 		<key type="b" name="use-percentage-for-policy">
 			<default>true</default>
